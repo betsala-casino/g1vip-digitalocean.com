@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/casinos.html", "destination": "/casinos", "permanent": true },
+    { "source": "/mobile.html", "destination": "/mobile", "permanent": true },
+    { "source": "/bonuses.html", "destination": "/bonuses", "permanent": true },
+    { "source": "/games.html", "destination": "/games", "permanent": true },
+    { "source": "/slots.html", "destination": "/slots", "permanent": true },
+    { "source": "/betting.html", "destination": "/betting", "permanent": true },
+    { "source": "/resources.html", "destination": "/resources", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/casinos", "destination": "/casinos.html" },
+    { "source": "/mobile", "destination": "/mobile.html" },
+    { "source": "/bonuses", "destination": "/bonuses.html" },
+    { "source": "/games", "destination": "/games.html" },
+    { "source": "/slots", "destination": "/slots.html" },
+    { "source": "/betting", "destination": "/betting.html" },
+    { "source": "/resources", "destination": "/resources.html" }
+  ]
+}

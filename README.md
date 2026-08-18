@@ -1,7 +1,14 @@
-# 港娛指南 — DigitalOcean Static Site
+# Vercel static deployment
 
-這是一個純靜態 HTML/CSS/JS 網站，已針對香港繁體中文（zh-HK）內容進行本地化。
+Upload all files from this archive to the repository root and deploy it as a static project on Vercel.
 
-## DigitalOcean App Platform
+Public page URLs are extensionless:
+- /casinos
+- /mobile
+- /bonuses
+- /games
+- /slots
+- /betting
+- /resources
 
-將此資料夾內容直接放到 GitHub repository 根目錄，然後在 DigitalOcean App Platform 建立 Static Site。網站不需要 build command，輸出目錄使用 repository root。
+The .html files are implementation files only. vercel.json rewrites clean public URLs to those files and permanently redirects direct .html URLs back to the clean versions.
